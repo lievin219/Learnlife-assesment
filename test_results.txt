@@ -1,0 +1,1 @@
+// the plain test-result.tsxt can not accept the png format so i used an altenative of putting the screenshoots as normal pictures

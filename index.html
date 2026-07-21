@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bike Rental App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+
+
+      <section class="hero">
+        <p class="eyebrow">Rwanda bike rental</p>
+        <h1>Find a bike in minutes</h1>
+        <p class="hero-copy">
+          Enter your dates and location to compare two local bike offers and book instantly.
+        </p>
+      </section>
+
+
+
+      <section class="card">
+        <form id="rental-form" class="rental-form">
+          <label for="start-date">Start date</label>
+          <input id="start-date" name="startDate" type="date" required />
+
+          <label for="end-date">End date</label>
+          <input id="end-date" name="endDate" type="date" required />
+
+          <label for="location">Location</label>
+          <input id="location" name="location" type="text" placeholder="e.g. Kigali" required />
+
+          <button type="submit">Find Bikes</button>
+          <p id="form-message" class="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+
+
+
+      <section id="results-section" class="card results-card" hidden>
+        <div class="section-header">
+          <h2>Available bikes</h2>
+          <p>Pick the bike that fits your route.</p>
+        </div>
+        <div id="results-list" class="results-list"></div>
+      </section>
+
+
+      <section id="confirmation-section" class="card confirmation-card" hidden>
+        <h2>Booking confirmed</h2>
+        <p id="confirmation-details" class="confirmation-details"></p>
+        <a href="index.html" class="secondary-link">Book another ride</a>
+      </section>
+
+
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
